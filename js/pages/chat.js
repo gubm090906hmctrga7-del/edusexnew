@@ -60,7 +60,7 @@ EduSex.alListo(async ({ sb }) => {
     escribiendo.remove();
 
     if (datosPersonales(texto)) {
-      burbuja('🔒 Por tu seguridad, evita escribir tu nombre, teléfono, correo o dirección. Este chat no necesita esos datos.', 'bot');
+      burbuja('🔒 Por tu seguridad, no compartas datos personales (nombre, teléfono, correo o dirección). Este chat no los necesita y no guarda tus mensajes.', 'bot');
     }
     const r = clasificar(texto);
     if (r) {

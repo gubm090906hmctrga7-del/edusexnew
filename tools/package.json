@@ -1,0 +1,12 @@
+{
+  "name": "educsex-tools",
+  "private": true,
+  "description": "Herramientas de desarrollo: pruebas E2E, capturas, diagramas y PDF (no se despliegan)",
+  "type": "module",
+  "scripts": {},
+  "devDependencies": {
+    "mermaid": "^11.17.2",
+    "pg": "^8.23.1",
+    "puppeteer-core": "^23.11.1"
+  }
+}

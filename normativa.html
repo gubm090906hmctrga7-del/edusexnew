@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Normativa e institucional · EducSex Villa Victoria</title>
+  <link rel="icon" href="img/logo-educsex.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="normativa" data-auth="user">
+  <div id="app-header"></div>
+  <main id="main" class="auth-guard">
+    <section class="page-header py-4 mb-4">
+      <div class="container">
+        <nav aria-label="Ruta de navegación"><ol class="breadcrumb mb-2 small"><li class="breadcrumb-item"><a href="dashboard.html">Mi panel</a></li><li class="breadcrumb-item active" aria-current="page">Normativa e institucional</li></ol></nav>
+        <h1 class="h2 mb-1">Sección normativa e institucional</h1>
+        <p class="mb-0">Leyes y normas que te protegen, el impacto del embarazo temprano y la información institucional de salud en Villa Victoria.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <ul class="nav nav-pills gap-2 mb-4 flex-wrap" aria-label="Apartados de esta sección">
+        <li class="nav-item"><a class="nav-link border" href="#marco"><i class="bi bi-bank me-1"></i>Marco normativo</a></li>
+        <li class="nav-item"><a class="nav-link border" href="estadisticas.html"><i class="bi bi-bar-chart me-1"></i>A. Estadísticas</a></li>
+        <li class="nav-item"><a class="nav-link border" href="derechos.html"><i class="bi bi-heart me-1"></i>B. Derechos</a></li>
+        <li class="nav-item"><a class="nav-link border" href="#impacto"><i class="bi bi-signpost-split me-1"></i>C. Impacto del embarazo temprano</a></li>
+        <li class="nav-item"><a class="nav-link border" href="#institucional"><i class="bi bi-building me-1"></i>D. Colaboración institucional</a></li>
+      </ul>
+
+      <section id="marco" class="mb-5" aria-labelledby="t-marco">
+        <h2 id="t-marco" class="h3 mb-3"><i class="bi bi-bank text-primary me-2"></i>Marco normativo</h2>
+        <div class="row g-4" data-seccion="normativa"></div>
+      </section>
+
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-md-6"><a class="stretched-card-link" href="estadisticas.html"><div class="card card-es hoverable p-4 h-100 d-flex flex-row gap-3">
+            <span class="icon-bubble ib-secondary"><i class="bi bi-bar-chart"></i></span>
+            <div><h2 class="h5">A. Estadísticas de embarazo adolescente</h2><p class="text-muted mb-0">Indicadores del INEGI, CONAPO e IGECEM para Villa Victoria, el Estado de México y el país, con gráficas e interpretación.</p></div></div></a></div>
+          <div class="col-md-6"><a class="stretched-card-link" href="derechos.html"><div class="card card-es hoverable p-4 h-100 d-flex flex-row gap-3">
+            <span class="icon-bubble ib-accent"><i class="bi bi-heart"></i></span>
+            <div><h2 class="h5">B. Derechos sexuales y reproductivos</h2><p class="text-muted mb-0">Derechos, consentimiento, prevención y acceso a servicios de salud e información confiable.</p></div></div></a></div>
+        </div>
+      </section>
+
+      <section id="impacto" class="mb-5" aria-labelledby="t-impacto">
+        <h2 id="t-impacto" class="h3 mb-1"><i class="bi bi-signpost-split text-primary me-2"></i>C. Impacto del embarazo temprano</h2>
+        <p class="text-muted mb-3">Información respetuosa y sin estigmas sobre cómo un embarazo temprano puede influir en distintas áreas de la vida, y cómo las redes de apoyo ayudan.</p>
+        <div class="row g-4" data-seccion="impacto"></div>
+      </section>
+
+      <section id="institucional" class="mb-5" aria-labelledby="t-inst">
+        <h2 id="t-inst" class="h3 mb-1"><i class="bi bi-building text-primary me-2"></i>D. Colaboración institucional</h2>
+        <div class="alert alert-info d-flex gap-2"><i class="bi bi-info-circle-fill mt-1"></i>
+          <div>EducSex Villa Victoria es un proyecto escolar. <strong>No existe un convenio de colaboración formal confirmado</strong> con IMSS-Bienestar ni con otra institución de salud. La información de esta sección proviene de fuentes oficiales públicas.</div></div>
+        <div class="row g-4" data-seccion="institucional"></div>
+      </section>
+    </div>
+  </main>
+  <div id="app-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/contenidos.js"></script>
+</body>
+</html>

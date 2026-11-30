@@ -1,0 +1,207 @@
+/* =====================================================================
+   EducSex Villa Victoria — Hoja de estilos principal
+   Bootstrap 5 + identidad visual propia (juvenil, institucional, accesible)
+   ===================================================================== */
+:root {
+  --es-primary: #5b2ca8;        /* violeta EducSex */
+  --es-primary-dark: #43207e;
+  --es-primary-soft: #efe9fb;
+  --es-secondary: #0d7f82;      /* turquesa */
+  --es-secondary-soft: #e3f4f4;
+  --es-accent: #e8505b;         /* coral */
+  --es-accent-soft: #fdecee;
+  --es-yellow: #f6b93b;
+  --es-guinda: #8f1d3f;         /* institucional Estado de México */
+  --es-bg: #f7f5fc;
+  --es-text: #1f1b2d;
+  --es-muted: #5f5a70;
+  --es-radius: 1rem;
+  --es-shadow: 0 6px 24px rgba(55, 30, 110, .08);
+
+  /* Paleta categórica para gráficas (orden fijo, validada) */
+  --series-1: #257de0;  /* Villa Victoria */
+  --series-2: #f47230;  /* Estado de México */
+  --series-3: #00b894;  /* Nacional */
+
+  --bs-primary: var(--es-primary);
+  --bs-primary-rgb: 91, 44, 168;
+  --bs-link-color: var(--es-primary);
+  --bs-link-color-rgb: 91, 44, 168;
+  --bs-link-hover-color: var(--es-primary-dark);
+  --bs-body-font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bs-body-color: var(--es-text);
+}
+
+body { background: var(--es-bg); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; }
+h1, h2, h3, h4, .display-5, .display-6 { font-family: "Poppins", var(--bs-body-font-family); font-weight: 700; letter-spacing: -.01em; }
+a { text-underline-offset: 3px; }
+.text-muted { color: var(--es-muted) !important; }
+
+/* ---------- Botones con la identidad ---------- */
+.btn-primary { --bs-btn-bg: var(--es-primary); --bs-btn-border-color: var(--es-primary);
+  --bs-btn-hover-bg: var(--es-primary-dark); --bs-btn-hover-border-color: var(--es-primary-dark);
+  --bs-btn-active-bg: var(--es-primary-dark); --bs-btn-disabled-bg: var(--es-primary); --bs-btn-disabled-border-color: var(--es-primary); }
+.btn-outline-primary { --bs-btn-color: var(--es-primary); --bs-btn-border-color: var(--es-primary);
+  --bs-btn-hover-bg: var(--es-primary); --bs-btn-hover-border-color: var(--es-primary); --bs-btn-active-bg: var(--es-primary-dark); }
+.btn-secondary-es { --bs-btn-color: #fff; --bs-btn-bg: var(--es-secondary); --bs-btn-border-color: var(--es-secondary);
+  --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #0a6567; --bs-btn-hover-border-color: #0a6567; }
+.btn { border-radius: .75rem; font-weight: 600; }
+.form-control, .form-select { border-radius: .65rem; }
+.form-control:focus, .form-select:focus, .btn:focus-visible, .form-check-input:focus {
+  border-color: var(--es-primary); box-shadow: 0 0 0 .2rem rgba(91, 44, 168, .25); }
+.form-check-input:checked { background-color: var(--es-primary); border-color: var(--es-primary); }
+.text-primary { color: var(--es-primary) !important; }
+.bg-primary { background-color: var(--es-primary) !important; }
+.text-secondary-es { color: var(--es-secondary) !important; }
+
+/* ---------- Encabezado institucional ---------- */
+.inst-bar { background: #fff; border-bottom: 3px solid var(--es-guinda); }
+.inst-bar img.logo-gob { height: 40px; width: auto; }
+.inst-bar img.logo-cecytem { height: 46px; width: auto; }
+.inst-bar .inst-text { font-size: .78rem; line-height: 1.15; color: var(--es-muted); }
+
+.navbar-es { background: linear-gradient(90deg, var(--es-primary) 0%, #7a3fc9 55%, var(--es-secondary) 130%); }
+.navbar-es .navbar-brand { font-family: "Poppins", sans-serif; font-weight: 800; color: #fff; display: flex; align-items: center; gap: .5rem; }
+.navbar-es .navbar-brand .brand-mark { width: 38px; height: 38px; }
+.navbar-es .nav-link { color: rgba(255, 255, 255, .9); font-weight: 600; border-radius: .6rem; padding-inline: .7rem !important; }
+.navbar-es .nav-link:hover, .navbar-es .nav-link:focus { color: #fff; background: rgba(255, 255, 255, .14); }
+.navbar-es .nav-link.active { color: #fff; background: rgba(255, 255, 255, .22); }
+.navbar-es .navbar-toggler { border-color: rgba(255, 255, 255, .5); }
+.navbar-es .navbar-toggler-icon { filter: invert(1); }
+.navbar-es .dropdown-menu { border-radius: .8rem; border: 0; box-shadow: var(--es-shadow); }
+
+.config-warning { background: #fff4d6; border-bottom: 1px solid #f0d58a; font-size: .9rem; }
+
+/* ---------- Héroe ---------- */
+.hero { background: radial-gradient(circle at 85% 15%, rgba(13, 127, 130, .22), transparent 45%),
+                    radial-gradient(circle at 10% 90%, rgba(232, 80, 91, .16), transparent 40%),
+                    linear-gradient(135deg, #fff 0%, var(--es-primary-soft) 100%);
+  border-radius: 0 0 2rem 2rem; }
+.hero .badge-soft { background: var(--es-primary-soft); color: var(--es-primary); font-weight: 700; }
+.hero-illustration { max-width: 420px; width: 100%; }
+.page-header { background: linear-gradient(135deg, var(--es-primary) 0%, #7a3fc9 60%, var(--es-secondary) 140%);
+  color: #fff; border-radius: 0 0 1.5rem 1.5rem; }
+.page-header p { color: rgba(255, 255, 255, .88); }
+.page-header .breadcrumb a { color: #fff; }
+.page-header .breadcrumb-item.active, .page-header .breadcrumb-item + .breadcrumb-item::before { color: rgba(255, 255, 255, .75); }
+
+/* ---------- Tarjetas ---------- */
+.card-es { border: 0; border-radius: var(--es-radius); box-shadow: var(--es-shadow); background: #fff; }
+.card-es.hoverable { transition: transform .15s ease, box-shadow .15s ease; }
+.card-es.hoverable:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(55, 30, 110, .14); }
+.icon-bubble { width: 52px; height: 52px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+.ib-primary { background: var(--es-primary-soft); color: var(--es-primary); }
+.ib-secondary { background: var(--es-secondary-soft); color: var(--es-secondary); }
+.ib-accent { background: var(--es-accent-soft); color: #c23642; }
+.ib-yellow { background: #fff4da; color: #9a6400; }
+.stretched-card-link { text-decoration: none; color: inherit; }
+.source-note { font-size: .82rem; color: var(--es-muted); }
+.source-note a { word-break: break-word; }
+.content-body p { margin-bottom: .75rem; }
+.content-body ul { padding-left: 1.2rem; }
+.content-body li { margin-bottom: .3rem; }
+
+/* ---------- Franja de ayuda ---------- */
+.help-strip { background: var(--es-accent-soft); border: 1px solid #f6c4c9; border-radius: var(--es-radius); }
+.help-strip .phone { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 1.2rem; color: #b0222f; }
+
+/* ---------- Formularios de autenticación ---------- */
+.auth-wrapper { max-width: 480px; }
+.auth-card { border-radius: 1.25rem; }
+.password-toggle { cursor: pointer; }
+.form-text-strength { height: 6px; border-radius: 3px; background: #e9e6f0; overflow: hidden; }
+.form-text-strength span { display: block; height: 100%; width: 0; transition: width .2s, background .2s; }
+
+/* Protección visual de páginas privadas mientras se valida la sesión */
+.auth-guard { visibility: hidden; }
+.auth-guard.auth-ok { visibility: visible; }
+.page-loader { min-height: 40vh; display: flex; align-items: center; justify-content: center; }
+
+/* ---------- Mitos y realidades ---------- */
+.myth-card { border-left: 6px solid var(--es-primary); }
+.myth-card.answered-ok { border-left-color: #1f9d55; }
+.myth-card.answered-bad { border-left-color: var(--es-accent); }
+.myth-card .statement { font-size: 1.12rem; font-weight: 700; }
+.myth-feedback { border-radius: .75rem; }
+.tag-mito { background: var(--es-accent-soft); color: #b0222f; }
+.tag-realidad { background: #e2f6ea; color: #13703b; }
+
+/* ---------- Mapa ---------- */
+#map { height: 520px; border-radius: var(--es-radius); box-shadow: var(--es-shadow); z-index: 1; }
+.center-list { max-height: 520px; overflow-y: auto; }
+.center-item { cursor: pointer; border-radius: .8rem; }
+.center-item.active { outline: 2px solid var(--es-primary); }
+.leaflet-popup-content { font-family: var(--bs-body-font-family); font-size: .9rem; }
+
+/* ---------- Chat ---------- */
+.chat-box { height: 460px; overflow-y: auto; background: #fbfaff; border-radius: var(--es-radius) var(--es-radius) 0 0; }
+.chat-msg { max-width: 85%; padding: .7rem 1rem; border-radius: 1rem; margin-bottom: .75rem; white-space: pre-line; line-height: 1.45; }
+.chat-msg.bot { background: #fff; border: 1px solid #e7e2f3; border-bottom-left-radius: .25rem; }
+.chat-msg.user { background: var(--es-primary); color: #fff; margin-left: auto; border-bottom-right-radius: .25rem; }
+.chat-msg.alert-pro { background: var(--es-accent-soft); border: 1px solid #f3b4ba; }
+.chat-chip { border-radius: 2rem; font-size: .85rem; }
+.typing span { display: inline-block; width: 7px; height: 7px; margin: 0 1px; border-radius: 50%; background: #a99bd0; animation: blink 1.2s infinite; }
+.typing span:nth-child(2) { animation-delay: .2s; } .typing span:nth-child(3) { animation-delay: .4s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .3; } 40% { opacity: 1; } }
+
+/* ---------- Cuestionarios ---------- */
+.question-card.missing { outline: 2px solid var(--es-accent); }
+.option-label { display: block; border: 1px solid #ddd6ee; border-radius: .75rem; padding: .7rem .9rem; cursor: pointer; transition: background .1s, border-color .1s; }
+.option-label:hover { background: var(--es-primary-soft); }
+.form-check-input:checked + .option-label, .option-input:checked + .option-label { border-color: var(--es-primary); background: var(--es-primary-soft); }
+.option-input { position: absolute; opacity: 0; }
+.option-input:focus-visible + .option-label { box-shadow: 0 0 0 .2rem rgba(91, 44, 168, .3); }
+.score-ring { width: 150px; height: 150px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-direction: column;
+  background: conic-gradient(var(--es-secondary) calc(var(--p) * 1%), #e9e6f0 0); position: relative; }
+.score-ring::before { content: ""; position: absolute; inset: 14px; background: #fff; border-radius: 50%; }
+.score-ring > * { position: relative; }
+.feedback-ok { border-left: 5px solid #1f9d55; }
+.feedback-bad { border-left: 5px solid var(--es-accent); }
+
+/* ---------- Estadísticas ---------- */
+.stat-tile .value { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 2rem; line-height: 1.1; color: var(--es-text); }
+.stat-tile .label { color: var(--es-muted); font-size: .9rem; }
+.chart-wrap { position: relative; height: 320px; }
+.legend-dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: .35rem; vertical-align: -1px; }
+.interpretation { background: var(--es-secondary-soft); border-radius: .8rem; }
+
+/* ---------- Admin ---------- */
+.admin-nav .nav-link { color: var(--es-text); border-radius: .7rem; font-weight: 600; }
+.admin-nav .nav-link.active { background: var(--es-primary); color: #fff; }
+.table-es thead th { background: var(--es-primary-soft); color: var(--es-primary-dark); font-weight: 700; white-space: nowrap; }
+.table-es td { vertical-align: middle; }
+.truncate-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---------- Pie de página ---------- */
+.footer-es { background: #1f1638; color: rgba(255, 255, 255, .82); }
+.footer-es a { color: #fff; }
+.footer-es .small { color: rgba(255, 255, 255, .7); }
+
+/* ---------- Toasts ---------- */
+.toast-container { z-index: 1100; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 991.98px) {
+  .navbar-es .navbar-collapse { padding-bottom: .75rem; }
+}
+@media (max-width: 575.98px) {
+  .inst-bar img.logo-gob { height: 30px; }
+  .inst-bar img.logo-cecytem { height: 36px; }
+  .inst-bar .inst-text { display: none; }
+  #map { height: 380px; }
+  .chat-box { height: 400px; }
+  .chat-msg { max-width: 95%; }
+  .display-5 { font-size: 2rem; }
+}
+
+/* Movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Impresión */
+@media print {
+  .navbar-es, .inst-bar, .footer-es, .no-print { display: none !important; }
+  body { background: #fff; }
+}

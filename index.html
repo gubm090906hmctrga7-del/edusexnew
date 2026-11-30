@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EducSex Villa Victoria · Orientación sobre embarazo adolescente</title>
+  <meta name="description" content="Sitio educativo con información confiable, mitos y realidades, cuestionarios, estadísticas, centros de salud y chat anónimo sobre prevención del embarazo adolescente en Villa Victoria, Estado de México.">
+  <link rel="icon" href="img/logo-educsex.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="inicio" data-auth="public">
+  <div id="app-header"></div>
+
+  <main id="main" class="auth-guard">
+    <!-- Héroe -->
+    <section class="hero pt-5 pb-5 mb-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="badge badge-soft rounded-pill px-3 py-2 mb-3"><i class="bi bi-geo-alt-fill me-1"></i>Villa Victoria, Estado de México</span>
+            <h1 class="display-5 mb-3">Información confiable para decidir sobre tu <span class="text-primary">sexualidad</span> y tu <span class="text-secondary-es">proyecto de vida</span></h1>
+            <p class="lead text-muted mb-4">EducSex Villa Victoria te orienta sobre la prevención del embarazo adolescente con datos oficiales,
+              derechos, mitos y realidades, cuestionarios, centros de salud cercanos y un chat anónimo.</p>
+            <div class="d-flex flex-wrap gap-2" id="hero-cta">
+              <a href="registro.html" class="btn btn-primary btn-lg"><i class="bi bi-person-plus me-1"></i>Crear cuenta gratis</a>
+              <a href="login.html" class="btn btn-outline-primary btn-lg"><i class="bi bi-box-arrow-in-right me-1"></i>Iniciar sesión</a>
+            </div>
+            <p class="small text-muted mt-3 mb-0"><i class="bi bi-incognito me-1"></i>Para registrarte sólo necesitas un alias y un correo: no pedimos tu nombre real.</p>
+          </div>
+          <div class="col-lg-5 text-center">
+            <svg class="hero-illustration" viewBox="0 0 400 320" role="img" aria-label="Ilustración: jóvenes, escudo de protección y mapa">
+              <defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7a3fc9"/><stop offset="1" stop-color="#0d7f82"/></linearGradient></defs>
+              <circle cx="200" cy="160" r="140" fill="#efe9fb"/>
+              <path d="M200 50 L290 82 V150 C290 210 250 252 200 272 C150 252 110 210 110 150 V82 Z" fill="url(#hg)"/>
+              <path d="M200 205 C165 180 152 163 152 145 C152 131 163 120 177 120 C187 120 195 126 200 135 C205 126 213 120 223 120 C237 120 248 131 248 145 C248 163 235 180 200 205 Z" fill="#fff"/>
+              <circle cx="320" cy="90" r="30" fill="#f6b93b"/><path d="M320 78 v14 m0 9 v1" stroke="#1f1b2d" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="85" cy="230" r="34" fill="#e8505b"/><path d="M85 212 c-11 0 -18 8 -18 18 c0 14 18 26 18 26 s18 -12 18 -26 c0 -10 -7 -18 -18 -18 z" fill="#fff"/><circle cx="85" cy="229" r="6" fill="#e8505b"/>
+              <rect x="300" y="200" width="70" height="52" rx="14" fill="#fff" stroke="#d8cff0" stroke-width="3"/><path d="M314 218 h42 M314 232 h28" stroke="#5b2ca8" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dato clave -->
+    <section class="container mb-5" aria-labelledby="dato-titulo">
+      <div class="card card-es p-4">
+        <div class="row align-items-center g-4">
+          <div class="col-md-4 text-center">
+            <div class="stat-tile"><div class="value text-primary" style="font-size:3rem">17.9 %</div>
+            <div class="label">de los nacimientos de madres residentes en Villa Victoria (2022) fueron de madres menores de 20 años</div></div>
+          </div>
+          <div class="col-md-8">
+            <h2 id="dato-titulo" class="h4">¿Por qué este proyecto en Villa Victoria?</h2>
+            <p class="mb-2">Según el cálculo realizado con los datos abiertos de natalidad del INEGI, en 2022 se registraron 436 nacimientos de madres adolescentes
+              residentes en el municipio: una proporción mayor que la del Estado de México (14.9 %) y la nacional (14.1 %). Además, Villa Victoria tiene un grado
+              de marginación <strong>Alto</strong> según CONAPO (2020).</p>
+            <p class="source-note mb-0"><i class="bi bi-journal-text me-1"></i>Fuentes: <a href="https://www.inegi.org.mx/programas/natalidad/" target="_blank" rel="noopener">INEGI, Estadísticas de natalidad 2022 (datos abiertos, cálculo propio)</a>;
+              <a href="https://www.gob.mx/conapo/documentos/indices-de-marginacion-2020-284372" target="_blank" rel="noopener">CONAPO, Índice de marginación 2020</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulos -->
+    <section class="container mb-5" aria-labelledby="modulos-titulo">
+      <h2 id="modulos-titulo" class="h3 mb-1">Qué puedes hacer en EducSex</h2>
+      <p class="text-muted mb-4">Los módulos marcados con <i class="bi bi-lock-fill"></i> requieren iniciar sesión.</p>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="normativa.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-primary mb-3"><i class="bi bi-bank"></i></span>
+          <h3 class="h5">Normativa e impacto <i class="bi bi-lock-fill small text-muted"></i></h3>
+          <p class="text-muted mb-0">Leyes y normas que te protegen, impacto del embarazo temprano y servicios institucionales.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="derechos.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-accent mb-3"><i class="bi bi-heart"></i></span>
+          <h3 class="h5">Derechos sexuales <i class="bi bi-lock-fill small text-muted"></i></h3>
+          <p class="text-muted mb-0">Tus derechos, el consentimiento, la prevención y cómo acceder a servicios de salud.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="estadisticas.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-secondary mb-3"><i class="bi bi-bar-chart"></i></span>
+          <h3 class="h5">Estadísticas <i class="bi bi-lock-fill small text-muted"></i></h3>
+          <p class="text-muted mb-0">Gráficas con datos del INEGI, CONAPO e IGECEM y comparaciones territoriales.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="mitos.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-yellow mb-3"><i class="bi bi-lightbulb"></i></span>
+          <h3 class="h5">Mitos y realidades <i class="bi bi-lock-fill small text-muted"></i></h3>
+          <p class="text-muted mb-0">¿Mito o realidad? Pon a prueba lo que sabes con retroalimentación inmediata.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="cuestionarios.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-primary mb-3"><i class="bi bi-ui-checks"></i></span>
+          <h3 class="h5">Cuestionarios <i class="bi bi-lock-fill small text-muted"></i></h3>
+          <p class="text-muted mb-0">Evaluaciones con calificación automática, explicación de respuestas e historial.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="centros.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-secondary mb-3"><i class="bi bi-geo-alt"></i></span>
+          <h3 class="h5">Centros de salud</h3>
+          <p class="text-muted mb-0">Mapa con las unidades de salud de Villa Victoria registradas oficialmente y cómo llegar.</p></div></a></div>
+        <div class="col-sm-6 col-lg-4"><a class="stretched-card-link" href="chat.html"><div class="card card-es hoverable h-100 p-4">
+          <span class="icon-bubble ib-accent mb-3"><i class="bi bi-chat-heart"></i></span>
+          <h3 class="h5">Chat anónimo</h3>
+          <p class="text-muted mb-0">Resuelve dudas sin dar tu nombre. El asistente te indica cuándo acudir con un profesional.</p></div></a></div>
+      </div>
+    </section>
+
+    <!-- Ayuda -->
+    <section class="container" aria-labelledby="ayuda-titulo">
+      <div class="help-strip p-4">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-6">
+            <h2 id="ayuda-titulo" class="h4 mb-1"><i class="bi bi-life-preserver me-2"></i>¿Necesitas ayuda ahora?</h2>
+            <p class="mb-0 text-muted">Si estás en peligro o atraviesas una crisis, no esperes: llama gratis.</p>
+          </div>
+          <div class="col-sm-6 col-lg-3"><div class="small text-muted">Emergencias</div><a class="phone text-decoration-none" href="tel:911">911</a></div>
+          <div class="col-sm-6 col-lg-3"><div class="small text-muted">Línea de la Vida (24 h)</div><a class="phone text-decoration-none" href="tel:8009112000">800 911 2000</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Si ya hay sesión, los botones del héroe llevan al panel
+    EduSex.alListo(({ perfil }) => {
+      if (!perfil) return;
+      document.getElementById('hero-cta').innerHTML =
+        `<a href="${perfil.rol === 'admin' ? 'admin.html' : 'dashboard.html'}" class="btn btn-primary btn-lg"><i class="bi bi-grid me-1"></i>Ir a mi panel</a>
+         <a href="chat.html" class="btn btn-outline-primary btn-lg"><i class="bi bi-chat-heart me-1"></i>Chat anónimo</a>`;
+    });
+  </script>
+</body>
+</html>

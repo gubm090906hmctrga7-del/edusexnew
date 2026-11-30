@@ -1,0 +1,11 @@
+# Dependencias de herramientas locales
+tools/node_modules/
+# Credenciales privadas (NUNCA subir)
+tools/.env
+.env
+*.local.json
+# Archivos temporales
+tools/out/
+*.log
+.DS_Store
+Thumbs.db

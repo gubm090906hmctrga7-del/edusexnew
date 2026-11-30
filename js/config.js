@@ -10,6 +10,6 @@
  * NUNCA coloques aquí la clave "service_role" / "secret" ni la contraseña de la base de datos.
  */
 window.EDUCSEX_CONFIG = {
-  SUPABASE_URL: 'https://TU-PROYECTO.supabase.co',
-  SUPABASE_ANON_KEY: 'TU-CLAVE-ANON-PUBLICA'
+  SUPABASE_URL: 'https://pgvmqbwnnvoyragfcvrm.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_kpVxE7d2Gd0COQ2sChKF7w_znen4AIP'
 };
